@@ -7,6 +7,7 @@ const modal = document.getElementById('modal');
 const modalDay = document.getElementById('modal-day');
 const modalTitle = document.getElementById('modal-title');
 const modalText = document.getElementById('modal-text');
+const modalLink = document.getElementById('modal-link');
 const modalClose = document.getElementById('modal-close');
 const toast = document.getElementById('toast');
 const themeToggle = document.getElementById('theme-toggle');
@@ -85,13 +86,27 @@ function showToast(msg) {
 // ─── Modal ───────────────────────────────────────────────────────────────────
 
 function openModal(num) {
-  const story = STORIES[num - 14] || { title: `День ${num}`, text: '' };
-  modalDay.textContent = `${num}. декабря`;
-  modalTitle.textContent = story.title;
-  modalText.textContent = story.text;
-  modal.classList.remove('hidden');
-  document.body.style.overflow = 'hidden';
-  requestAnimationFrame(() => modal.classList.add('open'));
+    const story = STORIES[num - 14] || {
+        title: `День ${num}`,
+        text: ''
+    };
+
+    modalDay.textContent = `${num} декабря`;
+    modalTitle.textContent = story.title;
+    modalText.textContent = story.text;
+
+    if (story.link) {
+        modalLink.href = story.link;
+        modalLink.classList.remove('hidden');
+    } else {
+        modalLink.classList.add('hidden');
+        modalLink.removeAttribute('href');
+    }
+
+    modal.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+
+    requestAnimationFrame(() => modal.classList.add('open'));
 }
 
 function closeModal() {

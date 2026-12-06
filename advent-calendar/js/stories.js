@@ -1,21 +1,24 @@
 // js/stories.js - 24 festliche Geschichten & Gedichte
 const STORIES = [
   {
-    title: "\"Ель\" Туве Янсон ",
-    text: `Не обязательно знать смысл праздника, чтобы однажды стать его частью`
+    title: "Не обязательно знать смысл праздника, чтобы однажды стать его частью`",
+    text: `\"Ель\" Туве Янсон `,
+    link: "https://vseskazki.su/janson-tuve/el-chitat.html"
   },
   {
-    title: "\"Слишком много Рождества\" Дино Буццати",
-    text: `Что, если в погоне за Рождеством мы забыли о самом Рождестве?`,
-    link: "https://example.com/story"
+    title: "Дино БуццатиЧто, если в погоне за Рождеством мы забыли о самом Рождестве?",
+    text: `\"Слишком много Рождества\" Дино Буццати`,
+    link: "https:google.com"
   },
   {
     title: "Zimtduft",
-    text: `Es gibt einen Duft, der keine Erklärung braucht. Zimt und Butter und etwas Warmes aus dem Ofen - und plötzlich bist du wieder Kind, stehst auf Zehenspitzen an der Küchentheke und wartest darauf, dass die Plätzchen endlich kühl genug sind. Manche Erinnerungen reisen nicht durch Bilder oder Worte. Sie reisen durch Düfte. Und in der Adventszeit öffnen sie alle Türen auf einmal.`
+    text: `.`,
+    link: "https:google.com"
   },
   {
     title: "Der alte Tannenbaum",
-    text: `Der Baum auf dem Dorfplatz war älter als die meisten Häuser um ihn herum. Jedes Jahr wurde er festlich geschmückt, und jedes Jahr versammelten sich die Menschen darunter. Kinder, die einst selbst als Kinder dabei gewesen waren, brachten nun ihre eigenen Kinder mit. Der Baum kannte sie alle. Er rauschte leise im Winterwind, als würde er sagen: "Willkommen zurück. Ich hab auf euch gewartet."`
+    text: ``,
+    link: "https:google.com"
   },
   {
     title: "Brief an den Nikolaus",
