@@ -599,6 +599,9 @@ body {
   .modal-card { padding: 36px 24px 30px; }
   .theme-toggle { width: 38px; height: 38px; top: 14px; right: 14px; }
   .admin-badge { top: 14px; left: 14px; font-size: 0.65rem; padding: 6px 11px; }
+  .door.is-locked .door-front { opacity: 0.75; }
+  .door.is-locked .door-num { color: var(--text); }
+  .door.is-locked .door-star { opacity: 0.35; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -635,8 +638,8 @@ body {
     }
 
     .calendar {
-        grid-template-columns: repeat(6, 1fr);
-        gap: 6px;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
     }
 
     .door-inner,
@@ -645,12 +648,36 @@ body {
     }
 
     .door-num {
-        font-size: 1rem;
+        font-size: 1.3rem;
     }
 
     .progress-section {
         padding: 0 16px 20px;
     }
+}
+
+/* New Year's Eve */
+
+.door.is-final .door-inner {
+    outline: 2px solid var(--gold);
+    outline-offset: -2px;
+    box-shadow: 0 0 20px rgba(245, 200, 76, 0.25);
+}
+
+.door.is-final .door-num {
+    color: var(--gold);
+}
+
+.door.is-final .door-star {
+    color: var(--gold-l);
+}
+
+.door.is-final .door-back {
+    background: linear-gradient(
+        145deg,
+        #b8860b,
+        #f5c84c
+    );
 }
 
 /* Story link button */
@@ -686,5 +713,52 @@ body {
 }
 
 .modal-link:active {
+    transform: scale(0.97);
+}
+
+/* Today's door */
+
+.door.is-today .door-inner {
+    outline: 2px solid var(--accent-3);
+    outline-offset: -2px;
+    box-shadow: 0 0 24px rgba(34, 211, 238, 0.45);
+}
+
+.door.is-today .door-num {
+    color: var(--accent-3);
+}
+
+.door.is-today .door-front {
+    border-color: var(--accent-3);
+}
+/* Share button */
+
+.share-section {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 32px 20px;
+}
+
+.share-btn {
+    padding: 14px 24px;
+    border-radius: 100px;
+    border: 1px solid var(--border-hi);
+    background: var(--surface);
+    color: var(--text-dim);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.share-btn:hover {
+    color: var(--text);
+    border-color: var(--accent-3);
+    background: var(--surface-hi);
+}
+
+.share-btn:active {
     transform: scale(0.97);
 }

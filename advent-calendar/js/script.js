@@ -153,6 +153,12 @@ function buildCalendar() {
 
     const door = document.createElement('div');
     door.className = 'door';
+    if (num === 31) {
+      door.classList.add('is-final');
+    }
+    if (isDecember() && num === day) {
+      door.classList.add('is-today');
+    }
     door.style.animationDelay = `${idx * 30}ms`;
     if (alreadyOpen) door.classList.add('is-open');
     if (!unlocked) door.classList.add('is-locked');
@@ -293,6 +299,23 @@ function initStars() {
   }
 }
 
+function shareAdvent() {
+    const url = "https://yevhen23tk.github.io/literary-advent-calendar/";
+
+    const message =
+        "📚 Литературный адвент — 18 зимних историй с 14 по 31 декабря. Присоединяйся! 🎄";
+
+    const shareUrl =
+        `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(message)}`;
+
+    const tg = window.Telegram?.WebApp;
+
+    if (tg?.platform && tg.platform !== 'unknown') {
+        tg.openTelegramLink(shareUrl);
+    } else {
+        window.open(shareUrl, '_blank', 'noopener,noreferrer');
+    }
+}
 // ─── Init ─────────────────────────────────────────────────────────────────────
 
 function init() {
@@ -300,8 +323,11 @@ function init() {
   initStars();
   initSnow();
 
-  if (!isDecember() && !isAdmin()) {
-    countdownDay.textContent = daysUntilDec();
+  document.getElementById('share-btn')
+    .addEventListener('click', shareAdvent);
+
+  if ((!isDecember() || todayDay() < 14) && !isAdmin()) {
+    countdownDay.textContent = String(daysUntilDec());
     countdownSec.classList.remove('hidden');
     progressSection.classList.add('hidden');
   }
