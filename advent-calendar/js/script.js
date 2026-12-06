@@ -50,17 +50,21 @@ function daysUntilDec() {
 // ─── Theme ───────────────────────────────────────────────────────────────────
 
 function initTheme() {
-  const stored = localStorage.getItem(THEME_KEY);
-  const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-  const theme = stored || (prefersLight ? 'light' : 'dark');
-  applyTheme(theme);
+    const stored = localStorage.getItem(THEME_KEY);
+    const theme = stored || 'dark';
 
-  themeToggle.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-    const next = current === 'light' ? 'dark' : 'light';
-    applyTheme(next);
-    localStorage.setItem(THEME_KEY, next);
-  });
+    applyTheme(theme);
+
+    themeToggle.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme') === 'light'
+            ? 'light'
+            : 'dark';
+
+        const next = current === 'light' ? 'dark' : 'light';
+
+        applyTheme(next);
+        localStorage.setItem(THEME_KEY, next);
+    });
 }
 
 function applyTheme(theme) {
