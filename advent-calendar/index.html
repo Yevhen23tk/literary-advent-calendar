@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Литературный адвент</title>
+  <meta name="description" content="Ein moderner, animierter digitaler Adventskalender" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient aurora glow -->
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora-blob b1"></span>
+    <span class="aurora-blob b2"></span>
+    <span class="aurora-blob b3"></span>
+  </div>
+
+  <!-- Snow canvas -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- Stars background -->
+  <div class="stars" id="stars" aria-hidden="true"></div>
+
+  <!-- Theme toggle -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Theme umschalten">
+    <span class="theme-icon theme-icon-sun">☀</span>
+    <span class="theme-icon theme-icon-moon">☾</span>
+  </button>
+
+  <!-- Admin badge -->
+  <div class="admin-badge hidden" id="admin-badge">Admin-Mod</div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-badge">✦ 14.– 31. Декабря</div>
+    <h1 class="site-title">Литературный<span class="site-title-accent">адвент</span></h1>
+    <p class="site-subtitle">Каждый день новая история</p>
+  </header>
+
+  <!-- Progress -->
+  <div class="progress-section" id="progress-section">
+    <div class="progress-row">
+      <span class="progress-label">Прогресс</span>
+      <span class="progress-count"><span id="progress-opened">0</span>/18 открыто</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </div>
+
+  <!-- Countdown (non-December) -->
+  <div id="countdown-section" class="countdown-section hidden">
+    <div class="countdown-card">
+      <div class="countdown-icon">🎄</div>
+      <h2 class="countdown-title">Еще немного подожди …</h2>
+      <p class="countdown-sub">Адвент открывается 14 декабря</p>
+      <div class="countdown-number" id="countdown-days">—</div>
+      <p class="countdown-label">Дней до адвента</p>
+    </div>
+  </div>
+
+  <!-- Calendar grid -->
+  <main class="calendar-wrapper">
+    <div class="calendar" id="calendar"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Schließen">✕</button>
+      <div class="modal-glow"></div>
+      <div class="modal-day-badge" id="modal-day">День 1</div>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <div class="modal-divider"></div>
+      <p class="modal-text" id="modal-text"></p>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/stories.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
