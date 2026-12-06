@@ -608,3 +608,83 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Mobile optimization */
+@media (max-width: 460px) {
+
+    .site-header {
+        padding: 32px 14px 16px;
+    }
+
+    .site-title {
+        font-size: clamp(1.6rem, 7vw, 2.2rem);
+        line-height: 1.15;
+        overflow-wrap: break-word;
+    }
+
+    .site-title-accent {
+        display: block;
+    }
+
+    .site-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .calendar-wrapper {
+        padding: 0 12px;
+    }
+
+    .calendar {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 6px;
+    }
+
+    .door-inner,
+    .door-face {
+        border-radius: 12px;
+    }
+
+    .door-num {
+        font-size: 1rem;
+    }
+
+    .progress-section {
+        padding: 0 16px 20px;
+    }
+}
+
+/* Story link button */
+
+.modal-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 54px;
+    margin-top: 28px;
+    padding: 16px 24px;
+
+    border-radius: 100px;
+    background: linear-gradient(
+        120deg,
+        var(--accent-1),
+        var(--accent-2)
+    );
+
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.modal-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+}
+
+.modal-link:active {
+    transform: scale(0.97);
+}
