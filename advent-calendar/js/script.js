@@ -41,8 +41,8 @@ function isAdmin() {
 function daysUntilDec() {
   const now = new Date();
   const year = now.getFullYear();
-  let dec1 = new Date(year, 11, 1);
-  if (now >= dec1) dec1 = new Date(year + 1, 11, 1);
+  let dec1 = new Date(year, 11, 14);
+  if (now >= dec1) dec1 = new Date(year + 1, 11, 14);
   return Math.ceil((dec1 - now) / 86_400_000);
 }
 
@@ -85,8 +85,8 @@ function showToast(msg) {
 // ─── Modal ───────────────────────────────────────────────────────────────────
 
 function openModal(num) {
-  const story = STORIES[num - 1] || { title: `Tag ${num}`, text: '' };
-  modalDay.textContent = `${num}. Dezember`;
+  const story = STORIES[num - 14] || { title: `День ${num}`, text: '' };
+  modalDay.textContent = `${num}. декабря`;
   modalTitle.textContent = story.title;
   modalText.textContent = story.text;
   modal.classList.remove('hidden');
@@ -113,9 +113,9 @@ document.addEventListener('keydown', e => {
 // ─── Progress ────────────────────────────────────────────────────────────────
 
 function updateProgress(opened) {
-  const count = opened.length;
-  progressOpened.textContent = count;
-  progressFill.style.width = `${(count / 24) * 100}%`;
+  const count = new Set(opened).size;
+  progressOpened.textContent = String(count);
+  progressFill.style.width = `${(count / 18) * 100}%`;
 }
 
 // ─── Calendar Build ──────────────────────────────────────────────────────────
@@ -130,7 +130,7 @@ function buildCalendar() {
 
   // Shuffle door order for a non-linear layout (deterministic per year)
   const seed = new Date().getFullYear();
-  const order = shuffle([...Array(24)].map((_, i) => i + 1), seed);
+  const order = shuffle([...Array(18)].map((_, i) => i + 14), seed);
 
   order.forEach((num, idx) => {
     const unlocked = admin || (isDecember() && num <= day);
@@ -158,11 +158,11 @@ function buildCalendar() {
       if (!unlocked) {
         door.classList.add('shake');
         setTimeout(() => door.classList.remove('shake'), 500);
-        showToast(`Türchen ${num} öffnet am ${num}. Dezember 🔒`);
+        showToast(`Окошко ${num} откроется ${num}. декабря 🔒`);
         return;
       }
       // Mark opened
-      if (!alreadyOpen) {
+      if (!opened.includes(num)) {
         opened.push(num);
         if (!admin) saveOpened(opened);
         updateProgress(opened);

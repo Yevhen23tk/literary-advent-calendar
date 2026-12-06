@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="ru">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adventskalender</title>
+  <title>Литературный адвент</title>
   <meta name="description" content="Ein moderner, animierter digitaler Adventskalender" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,20 +32,20 @@
   </button>
 
   <!-- Admin badge -->
-  <div class="admin-badge hidden" id="admin-badge">Admin-Modus</div>
+  <div class="admin-badge hidden" id="admin-badge">Admin-Mod</div>
 
   <!-- Header -->
   <header class="site-header">
-    <div class="header-badge">✦ 1.–24. Dezember</div>
-    <h1 class="site-title">Advents<span class="site-title-accent">kalender</span></h1>
-    <p class="site-subtitle">Jeden Tag ein neues Türchen, eine neue kleine Geschichte</p>
+    <div class="header-badge">✦ 14.– 31. Декабря</div>
+    <h1 class="site-title">Литературный<span class="site-title-accent">адвент</span></h1>
+    <p class="site-subtitle">Каждый день новая история</p>
   </header>
 
   <!-- Progress -->
   <div class="progress-section" id="progress-section">
     <div class="progress-row">
-      <span class="progress-label">Fortschritt</span>
-      <span class="progress-count"><span id="progress-opened">0</span>/24 geöffnet</span>
+      <span class="progress-label">Прогресс</span>
+      <span class="progress-count"><span id="progress-opened">0</span>/18 открыто</span>
     </div>
     <div class="progress-track">
       <div class="progress-fill" id="progress-fill"></div>
@@ -56,10 +56,10 @@
   <div id="countdown-section" class="countdown-section hidden">
     <div class="countdown-card">
       <div class="countdown-icon">🎄</div>
-      <h2 class="countdown-title">Noch nicht ganz Zeit …</h2>
-      <p class="countdown-sub">Der Kalender öffnet sich am 1. Dezember</p>
+      <h2 class="countdown-title">Еще немного подожди …</h2>
+      <p class="countdown-sub">Адвент открывается 14 декабря</p>
       <div class="countdown-number" id="countdown-days">—</div>
-      <p class="countdown-label">Tage bis zum Advent</p>
+      <p class="countdown-label">Дней до адвента</p>
     </div>
   </div>
 
@@ -74,7 +74,7 @@
     <div class="modal-card">
       <button class="modal-close" id="modal-close" aria-label="Schließen">✕</button>
       <div class="modal-glow"></div>
-      <div class="modal-day-badge" id="modal-day">Tag 1</div>
+      <div class="modal-day-badge" id="modal-day">День 1</div>
       <h2 class="modal-title" id="modal-title"></h2>
       <div class="modal-divider"></div>
       <p class="modal-text" id="modal-text"></p>

@@ -1,12 +1,13 @@
 // js/stories.js - 24 festliche Geschichten & Gedichte
 const STORIES = [
   {
-    title: "Der erste Schnee",
-    text: `In der Stille der Nacht fiel der erste Schnee des Jahres. Leise, fast zögerlich, als würde er fragen, ob er willkommen sei. Die Dächer wurden weiss, die Äste silbern. Ein Kind drückte sein Gesicht ans kalte Fenster und flüsterte: "Er ist da." Und mit dem Schnee kam das Gefühl, das kein Wort ganz fassen kann - das Gefühl, dass die schönste Zeit des Jahres begonnen hat.`
+    title: "\"Ель\" Туве Янсон ",
+    text: `Не обязательно знать смысл праздника, чтобы однажды стать его частью`
   },
   {
-    title: "Das Licht in der Dunkelheit",
-    text: `Grossmutter zündete immer als erste Kerze eine für die Hoffnung an. "Das Licht erinnert uns daran", sagte sie, während die kleine Flamme tanzend erwachte, "dass Dunkelheit nie das letzte Wort hat." Die Familie sass im Schein dieser einen Kerze, und obwohl draussen der Wind pfiff und die Nacht früh kam, war der Raum warm - nicht durch das Feuer allein, sondern durch das Zusammensein.`
+    title: "\"Слишком много Рождества\" Дино Буццати",
+    text: `Что, если в погоне за Рождеством мы забыли о самом Рождестве?`,
+    link: "https://example.com/story"
   },
   {
     title: "Zimtduft",
@@ -91,6 +92,10 @@ const STORIES = [
   {
     title: "Erster Weihnachtstag",
     text: `Das Haus war ruhiger als am Abend zuvor. Die Geschenke lagen geöffnet, der Baum brannte noch. Jemand schlief auf der Couch, jemand anderes las. In der Küche stand jemand und machte Kaffee, langsam, ohne Eile. Kein Plan, kein Muss. Nur dieser Tag, und die Menschen darin, und das Licht, das durch die Vorhänge fiel. Manchmal ist das Beste am Fest der Tag danach.`
+  },
+  {
+    title: "Bis nächstes Jahr",
+    text: `Der Adventskalender war geleert, alle vierundzwanzig Türchen offen. Sie betrachtete ihn noch einen Moment, bevor sie ihn sorgsam zusammenfaltete und in die Schachtel legte - für nächstes Jahr. Nicht weggeworfen, nicht vergessen. Aufgehoben. Weil das Schöne daran nicht das Öffnen allein ist, sondern das Wissen: Es kommt wieder. Jedes Jahr. Verlässlich wie der erste Schnee, warm wie eine Kerze in der Dunkelheit.`
   },
   {
     title: "Bis nächstes Jahr",
