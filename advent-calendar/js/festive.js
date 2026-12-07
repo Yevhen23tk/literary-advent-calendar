@@ -54,7 +54,7 @@
     const layer = document.createElement('div');
     layer.className = 'festive-fireworks';
     layer.setAttribute('aria-hidden', 'true');
-    document.body.append(layer);
+    popup.append(layer);
     const colors = ['#ffe08a', '#a855f7', '#22d3ee', '#ff626d', '#f4f4f8'];
     for (let burst = 0; burst < 5; burst++) {
       const x = random(12, 88), y = random(14, 82);
@@ -71,7 +71,7 @@
         layer.append(p);
       }
     }
-    setTimeout(() => layer.remove(), 4000);
+    setTimeout(() => layer.remove(), 5000);
   }
 
   function showPopup(title, text, icon, finale = false) {
@@ -91,6 +91,11 @@
 
   function testMode() {
     return typeof isAdmin === 'function' && isAdmin();
+  }
+
+  function allDoorsOpened() {
+    const doors = [...calendar.querySelectorAll('.door')];
+    return doors.length === 18 && doors.every(d => d.classList.contains('is-open') && !d.classList.contains('is-locked'));
   }
 
   function completeAfterReading() {
@@ -117,21 +122,40 @@
     popup.innerHTML = '<div class="festive-popup-icon" aria-hidden="true"></div><h2 id="festive-popup-title"></h2><p></p><button type="button" autofocus>Закрыть</button>';
     document.body.append(popup);
     popup.querySelector('button').addEventListener('click', () => popup.close());
-    popup.addEventListener('close', completeAfterReading);
+    popup.addEventListener('close', () => {
+      popup.querySelector('.festive-fireworks')?.remove();
+      completeAfterReading();
+    });
 
-    // Capture the door's state BEFORE the original click handler changes it.
+
     calendar.addEventListener('click', e => {
-      const door = e.target.closest('.door');
-      if (!door || !calendar.contains(door)) return;
-      if (door.classList.contains('is-locked')) { haptic('locked'); return; }
-      if (door.classList.contains('is-open')) return;
-      haptic('opened');
-      queueMicrotask(() => {
-        const doors = [...calendar.querySelectorAll('.door')];
-        if (doors.length === 18 && doors.every(d => d.classList.contains('is-open') && !d.classList.contains('is-locked'))) pending = true;
-      });
-    }, true);
+    const door = e.target.closest('.door');
+
+    if (!door || !calendar.contains(door)) return;
+
+    if (door.classList.contains('is-locked')) {
+        haptic('locked');
+        return;
+    }
+
+    if (door.classList.contains('is-open')) return;
+
+    haptic('opened');
+}, true);
+
+// Check calendar completion
+calendar.addEventListener('click', () => {
+    if (allDoorsOpened()) {
+        pending = true;
+        completeAfterReading();
+    }
+});
     new MutationObserver(completeAfterReading).observe(storyModal, { attributes: true, attributeFilter: ['class'] });
+    // Recover completion if all doors were opened before this update.
+    if (allDoorsOpened()) {
+      pending = true;
+      completeAfterReading();
+    }
 
     let taps = 0, firstTap = 0;
     title.addEventListener('click', () => {
