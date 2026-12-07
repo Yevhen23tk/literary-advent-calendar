@@ -1,107 +1,94 @@
 // js/stories.js - 24 festliche Geschichten & Gedichte
 const STORIES = [
   {
-    title: "Не обязательно знать смысл праздника, чтобы однажды стать его частью`",
+    title: "Не обязательно знать смысл праздника, чтобы однажды стать его частью.",
     text: `\"Ель\" Туве Янсон `,
     link: "https://vseskazki.su/janson-tuve/el-chitat.html"
   },
   {
-    title: "Дино БуццатиЧто, если в погоне за Рождеством мы забыли о самом Рождестве?",
-    text: `\"Слишком много Рождества\" Дино Буццати`,
-    link: "https:google.com"
+    title: "Иногда несколько мгновений человеческой доброты согревают сильнее зимнего солнца.",
+    text: `Рюноскэ Акутагава — «Мандарины»`,
+    link: "https://lib.ru/INOFANT/RUNOSKE/4a-11.txt"
   },
   {
-    title: "Zimtduft",
-    text: `.`,
-    link: "https:google.com"
+    title: "Даже на далёких планетах подготовка к Рождеству может превратиться в настоящее приключение.",
+    text: `Айзек Азимов — «Рождество на Ганимеде»`,
+    link: "https://asimovonline.ru/short-stories/rozhdestvo-na-ganimede/read/"
   },
   {
-    title: "Der alte Tannenbaum",
-    text: ``,
-    link: "https:google.com"
+    title: "Есть вещи, ценность которых не измеряется деньгами.",
+    text: `Николай Лесков — «Неразменный рубль»`,
+    link: "https://arheve.org/details/leskov-ns/nerazmennyy-rubl"
   },
   {
-    title: "Brief an den Nikolaus",
-    text: `Sie hatte den Brief schon dreimal neu geschrieben. Zu viele Wünsche, dann zu wenige, dann zu ordentliche Handschrift - das wirkte unecht. Schliesslich schrieb sie einfach: "Lieber Nikolaus, dieses Jahr wünsche ich mir, dass alle, die ich liebe, gesund bleiben. Alles andere ist Zugabe." Sie faltete den Brief sorgfältig und legte ihn auf die Fensterbank. Draussen begann es zu schneien.`
+    title: "Память обладает удивительным талантом превращать даже самые нелепые события в прекрасные воспоминания.",
+    text: `Тэффи — «Сладкие воспоминания»`,
+    link: "http://az.lib.ru/t/teffi/text_1925_vosp.shtml"
+
   },
   {
-    title: "Die Strickjacke",
-    text: `Oma strickte immer im Advent. Das Klappern der Nadeln war der Soundtrack der Dezembernachmittage. Jeder Masche ein Gedanke an die Person, für die das Stück bestimmt war. Wärme, eingewoben in Wolle. Wenn man die Jacke anzog, spürte man es irgendwie - dieses sorgfältige Denken an einen. Vielleicht ist das der eigentliche Sinn von Geschenken: nicht der Gegenstand, sondern die Zeit, die jemand für dich aufgewendet hat.`
+    title: "Порой самая невероятная загадка прячется там, где её меньше всего ожидаешь.",
+    text: `Артур Конан Дойл — «Голубой карбункул»`,
+    link: "https://conan-doyle.narod.ru/ash/karbun.ru.htm"
   },
   {
-    title: "Sternengucker",
-    text: `In klaren Dezembernächten sind die Sterne anders. Schärfer, näher, fast zudringlich hell. Der Junge lag auf dem Rücken im frischen Schnee und zählte sie. Bei siebenundzwanzig hörte er auf - nicht weil es keine mehr gab, sondern weil er einfach aufhörte zu zählen und anfing, nur noch zu staunen. Manchmal ist Staunen genug. Manchmal ist es alles.`
+    title: "Иногда стоит хорошенько подумать, прежде чем просить об исполнении желания.",
+    text: `Роберт Янг — «Санта-Клаус»`,
+    link: "https://homeread.net/book/santa-klaus-robert-yang"
   },
   {
-    title: "Heisse Schokolade",
-    text: `Es gibt eine Kunst, heisse Schokolade richtig zu machen. Nicht aus einem Päckchen, sondern langsam, mit echter Kuvertüre und warmer Milch, unter ständigem Rühren. Das Ergebnis ist dunkel, samtig, fast zu gut. Man hält die Tasse mit beiden Händen. Man trinkt langsam. Draussen schneit es vielleicht, oder es ist einfach kalt und grau - aber die Tasse macht einen eigenen kleinen Frieden.`
+    title: "За блеском праздничных огней порой скрывается совсем не сказочная история.",
+    text: `Фёдор Достоевский — «Ёлка и свадьба»`,
+    link: "https://knigityt.ru/33339-elka-i-svadba.html"
   },
   {
-    title: "Das Konzert",
-    text: `Die Kinder sangen leise falsch, und es war das Schönste, was man sich vorstellen konnte. Ihre Stimmen zitterten ein bisschen vor Aufregung, die Texte kamen nicht ganz zusammen, und einer hatte seinen Einsatz verschlafen. Aber die Eltern in den Reihen davor hörten nicht die falschen Töne. Sie hörten ihre Kinder. Und in diesem Moment war die kleine Schulbühne der bedeutendste Konzertsaal der Welt.`
+    title: "В рождественскую ночь порой случается то, чему даже разум не в силах найти объяснение.",
+    text: `Ги де Мопассан — «Рождественская сказка»`,
+    link: "https://skazkisomnoi.ru/rasskazy/mopassan-rozhdestvenskaya-skazka"
   },
   {
-    title: "Schneeball",
-    text: `Es begann harmlos mit einem einzigen Schneeball. Wer ihn geworfen hatte, war hinterher nicht mehr festzustellen - alle beschuldigten alle, niemand bedauerte etwas. Die halbe Nachbarschaft stand draussen, Erwachsene warfen auf Kinder, Kinder auf Erwachsene, jemand traf aus Versehen den Hund, der daraufhin freudig mitmachte. Als es dunkel wurde, gingen alle lachend und durchgefroren nach Hause. Abendessen schmeckte an dem Abend besonders gut.`
+    title: "Самые дорогие воспоминания пахнут детством, зимой и чем-то очень родным.",
+    text: `Трумен Капоте — «Воспоминания об одном Рождестве»`,
+    link: "https://lib.ru/INPROZ/KAPOTE/kapote_rem.txt"
   },
   {
-    title: "Adventskranz",
-    text: `Sie hatten ihn wieder zusammen gebastelt - ungleichmässig, mit zu viel Draht und einem Schleifenknoten, der schief sass. Aber er stand auf dem Tisch wie jedes Jahr, und die erste Kerze brannte ruhig und gleichmässig. Vier Sonntage, vier Lichter. Ein alter Rhythmus, der zuverlässiger kam als jeder Kalender. Manche Traditionen sind nicht wegen ihrer Schönheit wertvoll, sondern wegen ihrer Beständigkeit.`
+    title: "Настоящее чудо открывается тем, кто умеет смотреть на мир с добрым сердцем.",
+    text: `Сельма Лагерлёф — «Святая ночь»`,
+    link: "https://deti-online.com/skazki/svyataya-noch/"
   },
   {
-    title: "Der Postbote im Dezember",
-    text: `Im Dezember hat der Postbote es schwerer als im Rest des Jahres. Mehr Pakete, mehr Wege, mehr Klingeln, die nicht aufgemacht werden. Aber manchmal steht jemand an der Tür mit einem Lächeln und einem Stück selbstgebackenem Kuchen. "Für Sie, für die vielen Wege." Der Postbote nimmt es an, ein bisschen überrascht, ein bisschen gerührt. So reist ein kleines Stück Wärme durch die ganze Stadt.`
+    title: "Самые удивительные подарки не всегда можно завернуть в красивую бумагу.",
+    text: ` Рэй Брэдбери — «Подарок»`,
+    link: "https://share.google/j7FNbQj3M1JxjZMqx"
   },
   {
-    title: "Stille Nacht",
-    text: `Es gibt eine Stunde kurz nach Mitternacht im Dezember, in der alles still ist. Die Stadt hat aufgehört zu reden. Der Schnee dämpft jeden Ton. Man steht am Fenster und sieht in die leere Strasse, die im Lampenlicht golden schimmert, und spürt etwas, das schwer zu benennen ist - eine Vollständigkeit, als wäre dieser Moment genau richtig so. Nichts fehlt. Nichts ist zu viel. Nur Stille und Licht.`
+    title: "Что, если в погоне за Рождеством мы забыли о самом Рождестве?",
+    text: `"Слишком много Рождества" Дино Буццати`,
+    link: "https://readli.net/chitat-online/?b=8728&pg=1"
   },
   {
-    title: "Das vergessene Geschenk",
-    text: `Es lag ganz hinten im Schrank, hinter dem Wintermantel und einem Karton mit alten Fotos. Ein Päckchen in Geschenkpapier, von Hand beschriftet, undatiert. Er konnte sich nicht erinnern, wann er es eingepackt hatte oder für wen. Er öffnete es vorsichtig. Drinnen: ein Buch, das er einmal verschenken wollte und vergessen hatte. Er schlug die erste Seite auf und fing zu lesen an. Manchmal findet man Geschenke, die für einen selbst waren.`
+    title: "Иногда один вечер, одна мелодия и одна встреча могут изменить целую жизнь.",
+    text: `Александр Куприн — «Тапёр»`,
+    link: "https://ilibrary.ru/text/1760/p.1/index.html"
   },
   {
-    title: "Fensterlichter",
-    text: `In jedem Fenster der Strasse brannte ein Licht. Unterschiedliche Formen - Sterne, Kerzen, bunte Ketten -, aber alle mit demselben Gedanken: dass man von draussen sehen soll, dass hier drinnen jemand ist. Dass die Dunkelheit nicht ganz dunkel ist. Die Frau, die spät von der Arbeit nach Hause ging, verlangsamte ihren Schritt und betrachtete jedes einzelne Fenster. Sie kam zehn Minuten später an als üblich. Es war das Beste, was sie an diesem Tag erlebt hatte.`
+    title: "Не всякая встреча в зимнюю ночь бывает случайной. Некоторые меняют человека навсегда.",
+    text: `Чарльз Диккенс — «История о том, как гоблины похитили могильщика»`,
+    link: "https://astra-nova.org/issues/horisont/n005/%D1%87%D0%B0%D1%80%D0%BB%D1%8C%D0%B7-%D0%B4%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%BE-%D1%82%D0%BE%D0%BC-%D0%BA%D0%B0%D0%BA-%D0%B3%D0%BE%D0%B1%D0%BB%D0%B8/"
   },
   {
-    title: "Glühwein",
-    text: `Er war zu heiss, wie immer. Man musste warten, die Tasse hin und her wechseln, dabei durch den Dampf die Lichter des Weihnachtsmarkts anschauen. Irgendwann konnte man trinken - würzig, süss, wärmend von innen. Um einen herum sprachen fremde Menschen, und es störte nicht. Im Gegenteil: Es gehörte dazu. Diese besondere Erlaubnis im Dezember, nah beieinander zu stehen, obwohl man sich nicht kennt.`
+    title: "У каждой звезды есть своя история. И не каждая из них похожа на рождественскую сказку.",
+    text: `Артур Кларк — «Звезда»`,
+    link: "https://knizhin.com/books/122254-artur-klark-zvezda/read"
   },
   {
-    title: "Der Wunschzettel",
-    text: `Das Mädchen hatte einen sehr langen Wunschzettel geschrieben. Auf der letzten Zeile, nach all den Spielsachen und Büchern, stand in kleiner Schrift: "und dass Papa nicht mehr so viel arbeitet." Ihre Mutter las den Zettel heimlich durch. Sie legte ihn sorgfältig zusammen und legte ihn zurück. Dann rief sie ihren Mann an. Er kam an dem Abend früher nach Hause als seit Monaten. Sie fragte nicht, warum. Sie wusste es.`
+    title: "Волшебство начинается там, где кто-то очень хочет подарить радость другому.",
+    text: `Александр Грин — «Новогодний праздник отца и маленькой дочери»`,
+    link: "https://svetapp.rusneb.ru/catalog/novogodnii-prazdnik-otca-i-malenkoi-docheri"
   },
   {
-    title: "Weihnachtsbäckerei",
-    text: `Das Rezept war auf einem zerfledderten Zettel, die Schrift kaum noch lesbar. Aber sie kannte es auswendig - hatte es oft genug gemacht, immer dieselbe Reihenfolge, immer dieselbe Menge, immer dasselbe Ergebnis. Die Plätzchen sahen jedes Jahr gleich aus. Das war kein Zufall. Das war Absicht. Manche Dinge sollen sich nicht verändern. Manche Dinge sollen einfach sein wie sie immer waren.`
+    title: "Будущее всегда кажется загадкой. Особенно когда встречаешь его на пороге нового года.",
+    text: `Александр Беляев «Встреча Нового, 1954 года»`,
+    link: "https://bookchain.ai/belyaev-a-r/vstrecha-novogo-1954-goda"
   },
-  {
-    title: "Der Schneemann",
-    text: `Er stand nicht gerade, sein Schal sass schief, und die Nase - eigentlich eine Karotte - war etwas zu weit rechts geraten. Aber er stand. Die Kinder betrachteten ihr Werk mit dem Ernst von Künstlern vor einer Vernissage. "Er ist gut geworden", sagte die Ältere schliesslich. "Er ist der Beste", bestätigte der Kleine. Sie hatten recht. Er war der beste Schneemann, den es je gegeben hatte.`
-  },
-  {
-    title: "Heiligabend",
-    text: `Die Stunden vor dem Abend haben eine eigene Qualität. Alles ist halbfertig, irgendjemand sucht die Schere, der Baum ist noch nicht geschmückt, in der Küche riecht es nach fast fertigem Essen. Und doch liegt etwas in der Luft, das man nicht erzeugen kann - eine Art gespannte Freude, ein Halten des Atems. Als würde man gemeinsam auf etwas warten, das man schon kennt und trotzdem jedes Mal neu entdeckt.`
-  },
-  {
-    title: "Das Geschenk ohne Schleife",
-    text: `Es war nicht eingepackt. Kein Papier, keine Schleife, nicht mal ein Zettel dran. Einfach ein Buch auf dem Tisch, mit einem Lesezeichen drin. Er schlug es auf: Es war das Buch, über das er vor Wochen zufällig gesprochen hatte, beiläufig, kaum der Rede wert. Jemand hatte zugehört. Das war das eigentliche Geschenk - nicht das Buch, sondern dass jemand in dem Moment wirklich da gewesen war.`
-  },
-  {
-    title: "Der letzte Tag vor Weihnachten",
-    text: `Alle waren ein bisschen müde und ein bisschen aufgeregt. Der Supermarkt war chaotisch, die Strassen voll, die To-do-Liste noch nicht fertig. Aber dann, auf dem Heimweg, lag Schnee - dicker, echter, neuer Schnee - und plötzlich war alles halb so schlimm. Man blieb kurz stehen, liess eine Schneeflocke auf die Hand fallen, sah ihr beim Schmelzen zu. Manchmal braucht es nicht mehr als das.`
-  },
-  {
-    title: "Erster Weihnachtstag",
-    text: `Das Haus war ruhiger als am Abend zuvor. Die Geschenke lagen geöffnet, der Baum brannte noch. Jemand schlief auf der Couch, jemand anderes las. In der Küche stand jemand und machte Kaffee, langsam, ohne Eile. Kein Plan, kein Muss. Nur dieser Tag, und die Menschen darin, und das Licht, das durch die Vorhänge fiel. Manchmal ist das Beste am Fest der Tag danach.`
-  },
-  {
-    title: "Bis nächstes Jahr",
-    text: `Der Adventskalender war geleert, alle vierundzwanzig Türchen offen. Sie betrachtete ihn noch einen Moment, bevor sie ihn sorgsam zusammenfaltete und in die Schachtel legte - für nächstes Jahr. Nicht weggeworfen, nicht vergessen. Aufgehoben. Weil das Schöne daran nicht das Öffnen allein ist, sondern das Wissen: Es kommt wieder. Jedes Jahr. Verlässlich wie der erste Schnee, warm wie eine Kerze in der Dunkelheit.`
-  },
-  {
-    title: "Bis nächstes Jahr",
-    text: `Der Adventskalender war geleert, alle vierundzwanzig Türchen offen. Sie betrachtete ihn noch einen Moment, bevor sie ihn sorgsam zusammenfaltete und in die Schachtel legte - für nächstes Jahr. Nicht weggeworfen, nicht vergessen. Aufgehoben. Weil das Schöne daran nicht das Öffnen allein ist, sondern das Wissen: Es kommt wieder. Jedes Jahr. Verlässlich wie der erste Schnee, warm wie eine Kerze in der Dunkelheit.`
-  }
 ];
