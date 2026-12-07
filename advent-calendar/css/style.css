@@ -768,16 +768,3 @@ body {
 .creator-credit a:hover {
     color: var(--accent-3);
 }
-
-/* Mobile performance optimization */
-@media (max-width: 720px) {
-
-    .door-front {
-        backdrop-filter: none;
-        -webkit-backdrop-filter: none;
-    }
-
-    .aurora-blob {
-        filter: blur(50px);
-    }
-}
