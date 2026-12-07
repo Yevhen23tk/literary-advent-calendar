@@ -1,63 +1,55 @@
-# 🎄 Adventskalender
+# 🎄 Literary Advent Calendar
+An interactive literary Advent calendar with 18 winter and Christmas stories, one for each day from December 14 to December 31. Built as a mobile-friendly website that can also be opened as a Telegram Mini App.
 
-Ein wiederverwendbarer digitaler Adventskalender – nur HTML, CSS und JavaScript. Kein Framework, kein Backend.
+Open the Advent calendar
+Features
+- 18 calendar doors with date-based unlocking and a countdown before December 14.
+- A shuffled layout that stays consistent throughout the year.
+- Story cards with short descriptions and optional reading links.
+- Progress tracking using browser localStorage.
+- Responsive layout, dark theme by default, and a light theme with saved preferences.
+- Animated aurora, snowfall, twinkling stars and occasional festive animations.
+- Separate sounds for opening a door and tapping a locked door.
+- Highlighting of the current day and red numbers for December 25 and 31.
+- Haptic feedback on supported mobile devices in Telegram.
+- A hidden festive surprise and a final celebration after all 18 doors are opened.
+- Calendar sharing via Telegram and Google Analytics 4 integration.
+The calendar interface and story descriptions are in Russian.
+Technology stack
+Component	Technology
+Frontend	HTML5, CSS3, vanilla JavaScript
+Local progress	Web Storage API (localStorage)
+Hosting	GitHub Pages, HTTPS
+Telegram integration	Telegram Mini Apps API
+Bot	Python, Aiogram
+Analytics	Google Analytics 4
+Version control	Git, GitHub
+The website runs without a dedicated backend. The optional Python bot requires a running process to respond to commands. Its availability is independent of the hosted calendar.
 
-## Features
 
-- Modernes Glassmorphism-Design mit animiertem Aurora-Hintergrund und Gradient-Akzenten
-- Light- & Dark-Theme (Umschalter oben rechts, merkt sich die Wahl)
-- 24 Türchen, die täglich ab dem 1. Dezember freigeschaltet werden
-- Fortschrittsanzeige („X/24 geöffnet“) mit animiertem Gradient-Balken
-- Außerhalb des Dezembers: freundlicher Countdown-Bildschirm
-- Geöffnete Türchen bleiben über `localStorage` gespeichert (auch nach Reload)
-- `localStorage` ist jahresgebunden – Türchen werden jedes Jahr automatisch zurückgesetzt
-- Jedes Türchen zeigt eine eigene, gemütliche Weihnachtsgeschichte
-- 3D-Flip-Animation beim Öffnen mit sanftem Spring-Effekt
-- Fallender Schnee & funkelnde Sterne im Hintergrund
-- Farbiger Partikeleffekt beim Öffnen eines neuen Türchens
-- Fehlermeldung (Toast + Schüttel-Animation) bei gesperrten Türchen
-- Reduzierte Bewegung wird respektiert (`prefers-reduced-motion`)
-- Responsiv für Desktop und Mobile
+#   Project structure
 
-## Projektstruktur
-
-```
-advent-calendar/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   ├── script.js     ← Kalender-Logik, Datum, localStorage, Animationen
-│   └── stories.js    ← 24 Geschichten & Gedichte
-├── assets/
-│   └── open.wav      ← (optional) Sound beim Öffnen
+literary-advent-calendar/
+├── index.html                  # Redirect to the calendar
+├── advent-calendar/
+│   ├── index.html              # Main application
+│   ├── css/
+│   │   ├── style.css            # Layout and themes
+│   │   └── festive.css          # Additional festive effects
+│   ├── js/
+│   │   ├── script.js            # Calendar logic and progress
+│   │   ├── stories.js           # Story content and reading links
+│   │   └── festive.js           # Festive interactions and animations
+│   └── assets/
+│       ├── open.wav            # Door-opening sound
+│       └── locked.wav          # Locked-door sound
+├── LICENSE
 └── README.md
-```
+The diagram focuses on the static web application; bot files may be managed separately.
 
-## Verwendung
+[//]: # (Credits and license)
+Adapted and maintained by Yevhen23tk.
 
-1. Ordner herunterladen oder klonen
-2. `index.html` im Browser öffnen – fertig
+Based on the original Adventskalender project by gradwohlandco. The original copyright and MIT license notice are retained in LICENSE.
 
-## Admin-Modus
-
-Alle Türchen unabhängig vom Datum öffnen:
-
-```
-index.html?admin
-```
-
-- Nützlich zum Testen oder Vorschauen
-- Im Admin-Modus wird **nichts in `localStorage` gelesen oder geschrieben** – alle Türchen starten immer frisch
-
-## Jedes Jahr wiederverwendbar
-
-Der Kalender erkennt automatisch den Monat. Im Dezember wird der Kalender aktiv, in allen anderen Monaten erscheint der Countdown. Die Türchen werden jedes Jahr neu gemischt (deterministisch nach Jahr). Der `localStorage`-Key enthält das aktuelle Jahr (`ac_opened_YYYY`), sodass die Türchen am 1. Dezember jedes Jahr automatisch zurückgesetzt werden – ohne manuellen Eingriff.
-
-## Inhalte anpassen
-
-Alle 24 Geschichten befinden sich in `js/stories.js` – einfach Titel und Text ersetzen.
-
-## Lizenz
-
-MIT License
+The MIT license applies to the software; third-party literary works and linked resources may have separate copyright and licensing terms.

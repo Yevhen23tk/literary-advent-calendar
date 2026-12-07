@@ -748,3 +748,23 @@ body {
 [data-theme="light"] .door.is-holiday .door-num {
     color: #c62828;
 }
+
+/* Creator credit */
+
+.creator-credit {
+    margin-top: 24px;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: var(--text-faint);
+    text-align: center;
+}
+
+.creator-credit a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.creator-credit a:hover {
+    color: var(--accent-3);
+}
