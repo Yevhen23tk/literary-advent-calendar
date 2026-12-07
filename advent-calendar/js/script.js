@@ -259,9 +259,7 @@ function initSnow() {
   resize();
   window.addEventListener('resize', resize);
 
-  const isMobile = window.matchMedia('(max-width: 720px)').matches;
-
-  const flakes = Array.from({ length: isMobile ? 35 : 90 }, () => ({
+  const flakes = Array.from({ length: 90 }, () => ({
     x: Math.random() * canvas.width,
     y: Math.random() * canvas.height,
     r: Math.random() * 2.2 + 0.5,
@@ -295,9 +293,8 @@ function initSnow() {
 
 function initStars() {
   const container = document.getElementById('stars');
-  const isMobile = window.matchMedia('(max-width: 720px)').matches;
 
-  for (let i = 0; i < (isMobile ? 25 : 70); i++) {
+  for (let i = 0;  i < 70; i++) {
     const s = document.createElement('span');
     s.className = 'star';
     s.style.left = `${Math.random() * 100}%`;
