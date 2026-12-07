@@ -656,30 +656,6 @@ body {
     }
 }
 
-/* New Year's Eve */
-
-.door.is-final .door-inner {
-    outline: 2px solid var(--gold);
-    outline-offset: -2px;
-    box-shadow: 0 0 20px rgba(245, 200, 76, 0.25);
-}
-
-.door.is-final .door-num {
-    color: var(--gold);
-}
-
-.door.is-final .door-star {
-    color: var(--gold-l);
-}
-
-.door.is-final .door-back {
-    background: linear-gradient(
-        145deg,
-        #b8860b,
-        #f5c84c
-    );
-}
-
 /* Story link button */
 
 .modal-link {
@@ -761,4 +737,14 @@ body {
 
 .share-btn:active {
     transform: scale(0.97);
+}
+
+/* Holiday numbers */
+
+.door.is-holiday .door-num {
+    color: #ff626d;
+}
+
+[data-theme="light"] .door.is-holiday .door-num {
+    color: #c62828;
 }
