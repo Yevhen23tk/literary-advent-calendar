@@ -157,8 +157,8 @@ function buildCalendar() {
 
     const door = document.createElement('div');
     door.className = 'door';
-    if (num === 31) {
-      door.classList.add('is-final');
+    if (num == 25 || num === 31) {
+      door.classList.add('is-holiday');
     }
     if (isDecember() && num === day) {
       door.classList.add('is-today');
@@ -181,6 +181,9 @@ function buildCalendar() {
 
     door.addEventListener('click', () => {
       if (!unlocked) {
+        new Audio('assets/locked.wav').play()
+            .catch(() => {});
+
         door.classList.add('shake');
         setTimeout(() => door.classList.remove('shake'), 500);
         showToast(`Окошко ${num} откроется ${num}. декабря 🔒`);
